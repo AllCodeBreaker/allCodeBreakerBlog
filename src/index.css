@@ -1,0 +1,36 @@
+:root{
+  --dusty-white: #f8f8f8;
+  --blue: #00adb5;
+  --dark: #121212;
+  --light-dark: #333333;
+  --white: #ffffff;
+  /* 
+    #1f1f1f;
+    #1e1e1e;
+    
+  
+  */
+}
+*{
+  margin: 0;
+  padding: 0;
+  border: 0px;
+}
+body{
+  background-color: var(--dark);
+  color: white;
+
+}
+
+h2{
+  border-left: 3px;
+  border-style: solid;
+  border-color: var(--blue);
+  padding: 1px 8px;
+  margin: 20px ;
+
+}
+
+section{
+  margin: 30px;
+}
