@@ -7,7 +7,7 @@ const Blogs = () => {
       <section>
         <h2 id="blogs">Blogs</h2>
         <div className="flex-blog">
-        <Post />
+          <Post />
         </div>
       </section>
     </>

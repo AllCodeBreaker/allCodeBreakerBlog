@@ -6,8 +6,11 @@ function App() {
 
   return (
     <>
+      <section id="home">
         <Header />
         <Blogs />
+      </section>
+        
     </>
   )
 }
